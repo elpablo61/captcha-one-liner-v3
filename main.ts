@@ -7,9 +7,9 @@ import { join } from "node:path";
 
 // The slider sting: perfection is the tell. A flawless drag is the
 // most robotic thing a hand can do, so the machine demands a do-over
-// — the only test a human passes by being sloppier.
+// — the only test a human passes by failing better.
 const ENTRY =
-  "Drag the slider to prove you're human. You dragged it in one perfect motion. Humans are never perfect. Try again, but worse.";
+  "Please drag the slider to prove you're human. You did it in one perfect motion — humans are never perfect. Try again, but worse.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
